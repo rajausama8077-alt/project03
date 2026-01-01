@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Welcome Studio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="login-page">
+
+    <div class="login-wrapper">
+        <div class="login-logo">
+            <svg width="40" height="40" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 70V30C10 18.9543 18.9543 10 30 10H50C61.0457 10 70 18.9543 70 30V70H10Z" stroke="white" stroke-width="5"/>
+                <path d="M25 70V45C25 42.2386 27.2386 40 30 40H50C52.7614 40 55 42.2386 55 45V70" stroke="white" stroke-width="5"/>
+            </svg>
+        </div>
+
+        <div class="login-card">
+            <h1>Welcome back</h1>
+            <p class="subtitle">Enter your details to access your studio</p>
+
+            <form class="login-form" action="index.html">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@company.com" required>
+                </div>
+
+                <div class="input-group">
+                    <div class="label-row">
+                        <label>Password</label>
+                        <a href="#" class="forgot-link">Forgot?</a>
+                    </div>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-login-submit">Sign In</button>
+            </form>
+
+            <div class="divider">
+                <span>or continue with</span>
+            </div>
+
+            <div class="social-login">
+                <button class="btn-social">
+                    <img src="https://www.svgrepo.com/show/355037/google.svg" alt="Google">
+                    Google
+                </button>
+            </div>
+
+            <p class="signup-prompt">
+                Don't have an account? <a href="#">Request a demo</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
